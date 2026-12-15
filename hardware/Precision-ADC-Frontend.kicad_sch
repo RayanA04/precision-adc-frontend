@@ -1,0 +1,18 @@
+(kicad_sch
+	(version 20230121)
+	(generator "eeschema")
+	(uuid "d3c606b9-2b20-43c5-8b32-45aa6c49738d")
+	(paper "A4")
+	(title_block
+		(title "Precision ADC Front End")
+		(date "2026-12-15")
+		(rev "1.0")
+		(company "Rayan")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

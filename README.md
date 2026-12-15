@@ -31,6 +31,16 @@ Designed in **KiCad 10**.
           --> [digital supply]      --> DVDD
 ```
 
+## Start here
+
+Open `hardware/Precision-ADC-Frontend.kicad_pro` in KiCad 10. The project already has:
+
+- an empty schematic and an empty PCB, with the title block filled in
+- a **4-layer stackup** (F.Cu, In1.Cu, In2.Cu, B.Cu, 1.6 mm FR-4). Deciding what each inner layer carries (ground, power, signals) is one of the design questions below.
+- a project-specific library, `rayan_parts`, for any symbol or footprint you have to draw yourself (same setup as the 433 MHz board)
+
+The files were written in an older KiCad format so they open in any recent version. KiCad 10 upgrades them the first time you save.
+
 ## Key parts and why
 
 **ADS1220.** A delta-sigma ADC trades speed for resolution: it samples very fast at low resolution, then a digital filter averages that down to a slow, very precise result. At 20 samples/s the filter rejects 50 Hz and 60 Hz mains hum at the same time, which is most of the noise in a real lab. The built-in PGA lets one board measure tiny signals (strain gauges, thermocouples) and larger ones.
@@ -58,7 +68,7 @@ One unbroken ground plane under the whole board. The analog parts (input, op-amp
 ## Repo layout
 
 ```
-hardware/   KiCad project (.kicad_pro, .kicad_sch, .kicad_pcb)
+hardware/   KiCad project (.kicad_pro, .kicad_sch, .kicad_pcb) + rayan_parts library
 sim/        LTspice/TINA files for the buffer and RC filter
 docs/       schematic PDF, renders, noise measurements
 fab/        Gerber + drill zip
