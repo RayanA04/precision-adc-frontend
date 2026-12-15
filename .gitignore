@@ -1,0 +1,21 @@
+# KiCad backups and local-only files
+*-backups/
+*.kicad_prl
+*.bak
+*.bck
+*-bak
+_autosave-*
+\#auto_saved_files#
+~*.lck
+*.lck
+fp-info-cache
+*-cache.lib
+# Generated junk
+*.zip.tmp
+.DS_Store
+Thumbs.db
+# LTspice
+*.raw
+*.log
+*.net
+*.op.raw
