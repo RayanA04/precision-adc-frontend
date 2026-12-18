@@ -4948,7 +4948,7 @@
 		)
 		(uuid "837fec26-2227-456e-81f7-a9d44a9019f5")
 	)
-	(label "AIN1"
+	(label "AIN0"
 		(at 44.45 120.65 0)
 		(effects
 			(font
@@ -4998,7 +4998,7 @@
 		)
 		(uuid "e53f6ea1-f1ef-49a2-a6c2-ffe06ca9018e")
 	)
-	(label "AIN0"
+	(label "AIN1"
 		(at 44.45 118.11 0)
 		(effects
 			(font
