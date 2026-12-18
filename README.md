@@ -61,7 +61,7 @@ Suggested register 0 for this board: `0x61` (MUX 0110, gain 1, PGA bypassed).
 | F.Cu | Components and signal routing (whole analog path) |
 | In1.Cu | Solid GND plane, unbroken under the whole board |
 | In2.Cu | +3.3VA power plane |
-| B.Cu | Remaining signals (SPI) |
+| B.Cu | A few short jumps (CS, SCLK, +3V3). The whole analog path stays on F.Cu with no vias. |
 
 The ground plane is one piece, not split. Analog parts sit on the input side and the SPI header and digital rail sit on the other, with the ADC straddling the boundary. Return current follows the path right under its trace, so as long as digital traces never route through the analog area, digital return current stays out of it too. The +3.3VA plane gives every analog supply pin a short via to power.
 
