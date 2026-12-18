@@ -760,6 +760,259 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Reference_Voltage:REF5025ID"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -1.27 8.255 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "REF5025ID"
+				(at -1.27 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+				(at -1.905 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+				(at -1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" "2.5V 0.05% 10mA Low Noise Precision Voltage Reference, SO-8"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Low Noise Precision Voltage Reference 2.5V"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOIC*3.9x4.9mm*P1.27mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "REF5025ID_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "REF5025ID_1_1"
+				(pin no_connect line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(hide yes)
+					(name "DNC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 7.62 270)
+					(length 2.54)
+					(name "Vin"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "Temp"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "Trim/NR"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "Vout"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -5.08 -5.08 90)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 7.62 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "DNC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Regulator_Linear:LP5907MFX-3.3"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1595,17 +1848,45 @@
 			(embedded_fonts no)
 		)
 	)
-	(junction
-		(at 27.94 27.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1aeee21d-81ac-497e-acf9-86cb67e4ba70")
+	(rectangle
+		(start 12.7 12.7)
+		(end 93.98 83.82)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0cfda947-85d7-4114-8f52-9d720dd395cd")
+	)
+	(text "Host header + power"
+		(exclude_from_sim no)
+		(at 83.058 14.478 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b5dc17c6-2d04-4d12-9412-2c76caed027c")
 	)
 	(junction
 		(at 78.74 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "44e5b877-c084-4335-96c3-d0bc7c2d00f9")
+	)
+	(junction
+		(at 105.41 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99cb23f7-43e6-4da1-abca-b068ee35fa8d")
+	)
+	(junction
+		(at 78.74 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d038ef03-2464-4bae-ab74-5091cf0c27a0")
 	)
 	(junction
 		(at 57.15 35.56)
@@ -1619,6 +1900,20 @@
 		(color 0 0 0 0)
 		(uuid "fe5327d2-a996-4848-9e7b-b1cfa4b01655")
 	)
+	(no_connect
+		(at 97.79 38.1)
+		(uuid "065bcb1d-ef9a-48b4-8661-db75e6dd78fb")
+	)
+	(wire
+		(pts
+			(xy 123.19 49.53) (xy 123.19 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "052eda81-b5d7-49ae-bc3e-e963a78d662c")
+	)
 	(wire
 		(pts
 			(xy 36.83 35.56) (xy 27.94 35.56)
@@ -1631,13 +1926,43 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 27.94) (xy 27.94 36.83)
+			(xy 78.74 35.56) (xy 78.74 36.83)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1e630538-64b1-47ce-bee5-0128a030b932")
+		(uuid "11f8214b-ca1b-4032-a311-ba71168dc84d")
+	)
+	(wire
+		(pts
+			(xy 123.19 40.64) (xy 123.19 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "176b0622-aac4-4342-86d2-b16364d7e950")
+	)
+	(wire
+		(pts
+			(xy 118.11 40.64) (xy 123.19 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c1ec08c-687a-4a88-be20-ba7cbaf26688")
+	)
+	(wire
+		(pts
+			(xy 105.41 24.13) (xy 105.41 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2faffa34-3600-47a2-9eb5-b5c3c0e08b59")
 	)
 	(wire
 		(pts
@@ -1731,6 +2056,26 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 44.45) (xy 134.62 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c94f81f-237d-4ab9-b114-fd5113c577da")
+	)
+	(wire
+		(pts
+			(xy 128.27 24.13) (xy 128.27 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6deb81bf-5757-4108-b839-9eadb903f93a")
+	)
+	(wire
+		(pts
 			(xy 25.4 67.31) (xy 30.48 67.31)
 		)
 		(stroke
@@ -1738,6 +2083,16 @@
 			(type default)
 		)
 		(uuid "77d304c0-ea1f-4655-8295-b90221d810c6")
+	)
+	(wire
+		(pts
+			(xy 121.92 24.13) (xy 128.27 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a2bad3e-3d08-4964-9a03-34e129ad1d0a")
 	)
 	(wire
 		(pts
@@ -1758,6 +2113,26 @@
 			(type default)
 		)
 		(uuid "7b9ec6f5-f0d0-41cf-ac9f-f1d51d9c84c1")
+	)
+	(wire
+		(pts
+			(xy 105.41 24.13) (xy 114.3 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8772696f-15b2-4132-b36c-96a9ec2b2274")
+	)
+	(wire
+		(pts
+			(xy 105.41 21.59) (xy 105.41 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b2b532b-d25b-45a0-95f9-52610bf372f0")
 	)
 	(wire
 		(pts
@@ -1791,6 +2166,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 45.72) (xy 105.41 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a81b93ac-123e-457b-94c4-33d60d44ef8b")
+	)
+	(wire
+		(pts
 			(xy 25.4 69.85) (xy 30.48 69.85)
 		)
 		(stroke
@@ -1798,6 +2183,16 @@
 			(type default)
 		)
 		(uuid "aa47a254-24d2-4a1c-9869-e22dbaa1bf68")
+	)
+	(wire
+		(pts
+			(xy 118.11 35.56) (xy 134.62 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab283389-daeb-4538-9b55-e493b6c13f35")
 	)
 	(wire
 		(pts
@@ -1821,7 +2216,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 34.29) (xy 78.74 36.83)
+			(xy 78.74 34.29) (xy 78.74 35.56)
 		)
 		(stroke
 			(width 0)
@@ -1838,6 +2233,16 @@
 			(type default)
 		)
 		(uuid "d6b9392f-ace5-489f-b7b6-a529f32e6cef")
+	)
+	(wire
+		(pts
+			(xy 134.62 36.83) (xy 134.62 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1d5224f-6653-4d61-9361-6d7485dd28b8")
 	)
 	(wire
 		(pts
@@ -1861,7 +2266,7 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 26.67) (xy 27.94 27.94)
+			(xy 27.94 26.67) (xy 27.94 36.83)
 		)
 		(stroke
 			(width 0)
@@ -1878,6 +2283,16 @@
 			(type default)
 		)
 		(uuid "f1116509-daa2-4be0-8d90-24b18f7f8005")
+	)
+	(label "VREF"
+		(at 124.46 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "317b35e3-c220-4785-9dae-84d35233e110")
 	)
 	(label "DOUT"
 		(at 30.48 69.85 180)
@@ -2163,6 +2578,86 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 118.11 24.13 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1a2894d1-1aaf-41e0-9704-091e7f8d570f")
+		(property "Reference" "C5"
+			(at 118.11 16.7672 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1uF"
+			(at 118.11 19.3072 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 121.92 23.1648 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 118.11 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 118.11 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3ff0e3ac-cf4a-4397-8b3e-525fda1ab6d8")
+		)
+		(pin "1"
+			(uuid "1173daed-1291-43e8-921e-00d5a35bb304")
+		)
+		(instances
+			(project "Precision-ADC-Frontend"
+				(path "/d3c606b9-2b20-43c5-8b32-45aa6c49738d"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 67.31 40.64 0)
 		(unit 1)
 		(body_style 1)
@@ -2238,6 +2733,84 @@
 			(project "Precision-ADC-Frontend"
 				(path "/d3c606b9-2b20-43c5-8b32-45aa6c49738d"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 134.62 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2acd3555-fdae-48d5-bad5-22189c5fc4e6")
+		(property "Reference" "#PWR019"
+			(at 134.62 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 134.62 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 134.62 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 134.62 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "74868bcb-cd51-4f83-ac8c-fce91f6573d9")
+		)
+		(instances
+			(project "Precision-ADC-Frontend"
+				(path "/d3c606b9-2b20-43c5-8b32-45aa6c49738d"
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -2322,6 +2895,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 123.19 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4b56f2ee-63f8-4c45-bc66-91d8b8f427ea")
+		(property "Reference" "#PWR018"
+			(at 123.19 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 123.19 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 123.19 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 123.19 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "28e9fa13-589a-4b21-909a-5e44949a2840")
+		)
+		(instances
+			(project "Precision-ADC-Frontend"
+				(path "/d3c606b9-2b20-43c5-8b32-45aa6c49738d"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 27.94 40.64 0)
 		(unit 1)
@@ -2398,6 +3049,109 @@
 			(project "Precision-ADC-Frontend"
 				(path "/d3c606b9-2b20-43c5-8b32-45aa6c49738d"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Reference_Voltage:REF5025ID")
+		(at 107.95 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5e08b433-5606-41d0-9eb7-fc159b8c4076")
+		(property "Reference" "U2"
+			(at 107.5533 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "REF5025ID"
+			(at 107.5533 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 106.045 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ref50.pdf"
+			(at 106.68 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" "2.5V 0.05% 10mA Low Noise Precision Voltage Reference, SO-8"
+			(at 107.95 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf881cf0-2a8a-44e0-95d3-04b3200418f4")
+		)
+		(pin "2"
+			(uuid "e825088f-ca95-40fb-b465-7fd1bf35cbd1")
+		)
+		(pin "8"
+			(uuid "733b0135-c58b-4bb7-9409-22c450ad2caf")
+		)
+		(pin "4"
+			(uuid "7c9f20f1-22ca-451e-8a27-acfeb5389224")
+		)
+		(pin "3"
+			(uuid "81bf6987-4f67-4cb2-a77a-bccd20edafb9")
+		)
+		(pin "5"
+			(uuid "aca9bc68-1e04-40ad-b683-4be477d81915")
+		)
+		(pin "7"
+			(uuid "c9cc1ce3-4956-4bc2-a5c7-c07ef13c009a")
+		)
+		(pin "6"
+			(uuid "200795a8-7539-471c-a94e-cf22d1eec80e")
+		)
+		(instances
+			(project "Precision-ADC-Frontend"
+				(path "/d3c606b9-2b20-43c5-8b32-45aa6c49738d"
+					(reference "U2")
 					(unit 1)
 				)
 			)
@@ -3065,6 +3819,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 128.27 27.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7f094c12-ac43-439d-9299-b1cc9a2dd4b0")
+		(property "Reference" "#PWR020"
+			(at 128.27 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 128.27 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 128.27 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e6750a32-e0b3-4465-82e8-2bd16d47c65b")
+		)
+		(instances
+			(project "Precision-ADC-Frontend"
+				(path "/d3c606b9-2b20-43c5-8b32-45aa6c49738d"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 57.15 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -3219,6 +4051,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 134.62 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "993a6d8c-ea84-4962-91a6-733d972ec4fe")
+		(property "Reference" "C6"
+			(at 138.43 39.3699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 138.43 41.9099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 135.5852 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 134.62 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 134.62 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0dde7ff0-c3cf-4890-907e-0eca9f7bef21")
+		)
+		(pin "1"
+			(uuid "0963411d-5a39-4dc4-a608-8938e11ea38e")
+		)
+		(instances
+			(project "Precision-ADC-Frontend"
+				(path "/d3c606b9-2b20-43c5-8b32-45aa6c49738d"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 29.21 62.23 90)
 		(unit 1)
@@ -3292,6 +4206,88 @@
 			(project "Precision-ADC-Frontend"
 				(path "/d3c606b9-2b20-43c5-8b32-45aa6c49738d"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 123.19 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ab05eaba-937a-4725-91dd-e4151e3992ed")
+		(property "Reference" "C7"
+			(at 127 44.4499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 127 46.9899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 124.1552 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 123.19 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 123.19 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "48792018-7993-43d9-9309-922c03b029a8")
+		)
+		(pin "1"
+			(uuid "b24298d9-d9c8-440a-b2c4-1b77dbca9db4")
+		)
+		(instances
+			(project "Precision-ADC-Frontend"
+				(path "/d3c606b9-2b20-43c5-8b32-45aa6c49738d"
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -3774,8 +4770,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 27.94 27.94 270)
+		(lib_id "power:+3.3VA")
+		(at 105.41 21.59 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3784,9 +4780,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "f96cab33-4f92-4f4f-b473-8e263c959d25")
-		(property "Reference" "#FLG03"
-			(at 29.845 27.94 0)
+		(uuid "e7b4b895-609b-44ea-b750-ec1086758576")
+		(property "Reference" "#PWR016"
+			(at 105.41 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3796,19 +4792,18 @@
 				)
 			)
 		)
-		(property "Value" "PWR_FLAG"
-			(at 31.75 27.9399 90)
+		(property "Value" "+3.3VA"
+			(at 105.41 16.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 27.94 27.94 0)
+			(at 105.41 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3819,7 +4814,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 27.94 27.94 0)
+			(at 105.41 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3829,8 +4824,8 @@
 				)
 			)
 		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 27.94 27.94 0)
+		(property "Description" "Power symbol creates a global label with name \"+3.3VA\""
+			(at 105.41 21.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3841,12 +4836,169 @@
 			)
 		)
 		(pin "1"
-			(uuid "bfba9abd-67d5-460d-aaf4-cd17ddf5102b")
+			(uuid "10e78aa8-6979-4173-b8e5-02cb79b4499c")
 		)
 		(instances
 			(project "Precision-ADC-Frontend"
 				(path "/d3c606b9-2b20-43c5-8b32-45aa6c49738d"
-					(reference "#FLG03")
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 105.41 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eb73c820-238a-4247-b390-c43ee99bde1c")
+		(property "Reference" "#PWR017"
+			(at 105.41 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 105.41 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.41 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 105.41 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fd02759f-0d39-4180-94d9-7bdbea63cba3")
+		)
+		(instances
+			(project "Precision-ADC-Frontend"
+				(path "/d3c606b9-2b20-43c5-8b32-45aa6c49738d"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 78.74 35.56 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f4a0b5e0-4124-4809-aaa1-eab74a49c7f2")
+		(property "Reference" "#FLG04"
+			(at 80.645 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 82.55 35.5599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 78.74 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df39d340-fd1e-44df-a11c-54e28c493c8c")
+		)
+		(instances
+			(project "Precision-ADC-Frontend"
+				(path "/d3c606b9-2b20-43c5-8b32-45aa6c49738d"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
