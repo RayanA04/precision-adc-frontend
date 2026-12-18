@@ -543,7 +543,7 @@
       },
       {
         "netclass": "Power",
-        "pattern": "VREF"
+        "pattern": "/VREF"
       }
     ]
   },
