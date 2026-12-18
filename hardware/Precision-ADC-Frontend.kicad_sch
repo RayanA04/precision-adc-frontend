@@ -3473,6 +3473,18 @@
 		(uuid "15eef280-f195-475b-a64b-3a9e10299083")
 	)
 	(rectangle
+		(start 12.7 83.82)
+		(end 110.49 146.05)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "61342def-cf8c-4748-afbd-018a0227aa01")
+	)
+	(rectangle
 		(start 93.98 12.7)
 		(end 144.78 83.82)
 		(stroke
@@ -3513,6 +3525,16 @@
 			)
 		)
 		(uuid "d9092726-d52d-4d21-8121-af185bb8bb71")
+	)
+	(text "ADS1220 + spare header"
+		(exclude_from_sim no)
+		(at 97.536 85.344 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f6bef4b8-390c-487b-b5bb-50db52e622bb")
 	)
 	(junction
 		(at 69.85 97.79)
